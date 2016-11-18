@@ -1,3 +1,8 @@
+- [*] checked
+- [x] also checked
+- [ ] not checked
+-     normal list item
+
 Welcome to the versions wiki!  
 .Parts of an atom  
 . Protons
