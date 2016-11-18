@@ -9,12 +9,24 @@ Welcome to the versions wiki!
 ----
 # i just wrote a comment in python
 # and maybe one more
+import os
+import urllib
+
+from flask import Flask, jsonify
+from flask import make_response
+from flask import request
+
+email_address = 'gaolong@dangdang.com wangguixiong@dangdang.com zhouyujie@dangdang.com'
+
+app = Flask(__name__)
+
+
+@app.route('/alarm/email', methods=['POST'])
 ----
 
 comment block is below:
 
 ////
 My comment block is here now  (C)
-
 It can be multiple paragraphs. Really.
 ////
