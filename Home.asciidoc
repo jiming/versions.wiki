@@ -3,3 +3,18 @@ Welcome to the versions wiki!
 . Protons
 . Electrons
 . Neutrons
+
+.python.py
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+----
+
+comment block is below:
+
+////
+My comment block is here now  (C)
+
+It can be multiple paragraphs. Really.
+////
